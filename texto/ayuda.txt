@@ -1,0 +1,25 @@
+〔 🏇  Carrera de caballos  🏇  〕
+1.	Tienes 30 segundos para completar el juego.
+2.	Responde correctamente las operaciones para que el caballo avance.
+3.	Completa el 100% antes de que acabe el tiempo para ganar.
+4.	Si gana, se le sumarán 10 puntos.
+
+〔 ⚔️  Batalla de operaciones  ⚔️   〕
+1.	Busca a un amigo.
+2.	Revisa que tú y él hayan registrado su usuario.
+3.	Ingresa al juego.
+4.	Inicia sesión del jugador #2.
+5.	Resuelve los 10 ejercicios en el menor tiempo posible.
+6.	Si te equivocas en las respuestas tendrás menos posibilidades de ganar.
+7.	Gana el jugador que más respuestas correctas tenga y el que haya completado el juego en el menor tiempo.
+8.	El jugador que pierda perderá 5 puntos.
+9.	El jugador que se le sumará hasta un máximo de 10 puntos.
+
+〔 🧠  Misión Matemática  🧠  〕
+1.	Tienes 25 segundos para completar el juego.
+2.	Completa la operación correctamente para ganar puntos.
+3.	Responde la mayor cantidad de preguntas antes de que termine el tiempo.
+4.	Podrás ganar hasta un máximo de 20 puntos.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
